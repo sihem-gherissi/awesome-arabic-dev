@@ -1,0 +1,38 @@
+name: Add Resource
+description: Suggest a verified Arabic or RTL developer resource
+title: "[Resource]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      placeholder: rtl-lint
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - UI, CSS, and RTL Styling
+        - Arabic Web and App Fonts
+        - Internationalization and Formatting
+        - Arabic NLP and Open-Source AI
+        - Linters, CLI Tools, and Automation
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Arabic / RTL Support Notes
+      description: Explain briefly what works well and any known limitations.
+    validations:
+      required: true
